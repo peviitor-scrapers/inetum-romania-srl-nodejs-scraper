@@ -1,0 +1,10 @@
+{
+  "id": "21651958",
+  "company": "INETUM ROMANIA S.R.L.",
+  "brand": "INETUM",
+  "status": "activ",
+  "location": ["București"],
+  "website": ["https://www.inetum.com"],
+  "career": ["https://www.inetum.com/en/careers"],
+  "scraperFile": "https://github.com/peviitor-scrapers/inetum-romania-srl-nodejs-scraper/actions/workflows/job-seeker-ro-spider.yml"
+}
