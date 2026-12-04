@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, CAL. VICTORIEI, NR.145, BIROUL 31, ET.3 |
 | Website | [https://www.inetum.com](https://www.inetum.com) |
 | Careers | [https://www.inetum.com/en/careers](https://www.inetum.com/en/careers) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (25)
+## Current Job Listings (23)
 
-_Generated: 2026-12-02T11:13:05.544Z_
+_Generated: 2026-12-04T06:38:39.775Z_
 
 ### Chief Data Office Protection Analyst  with French
 
@@ -34,13 +34,6 @@ _Generated: 2026-12-02T11:13:05.544Z_
 - **URL:** [https://www.inetum.com/global/en/careers/937d5710-ee91-46f7-8197-079c3252d1cf.html](https://www.inetum.com/global/en/careers/937d5710-ee91-46f7-8197-079c3252d1cf.html)
 - **Location:** București
 - **Tags:** java, spring, hibernate, rest, cloud, jenkins, sql, kafka, camunda, agile
-- **Status:** scraped
-
-### Data Developer
-
-- **URL:** [https://www.inetum.com/global/en/careers/d463ec9e-8a3d-4a37-8c56-721b5728b283.html](https://www.inetum.com/global/en/careers/d463ec9e-8a3d-4a37-8c56-721b5728b283.html)
-- **Location:** București
-- **Tags:** python, sql, oracle, agile
 - **Status:** scraped
 
 ### Client Support Specialist with French
@@ -91,13 +84,6 @@ _Generated: 2026-12-02T11:13:05.544Z_
 - **Tags:** sql
 - **Status:** scraped
 
-### Middle/Senior Java Full Stack Developer
-
-- **URL:** [https://www.inetum.com/global/en/careers/c53b75fe-4687-4574-8443-e5e5440572f3.html](https://www.inetum.com/global/en/careers/c53b75fe-4687-4574-8443-e5e5440572f3.html)
-- **Location:** București
-- **Tags:** java, react, spring, microservices, docker, kubernetes, git, ci/cd, sql, postgresql, agile
-- **Status:** scraped
-
 ### Mobile Developer - iOS
 
 - **URL:** [https://www.inetum.com/global/en/careers/9975b1ae-7f47-495b-afa9-f540cbdedd1b.html](https://www.inetum.com/global/en/careers/9975b1ae-7f47-495b-afa9-f540cbdedd1b.html)
@@ -138,7 +124,6 @@ _Generated: 2026-12-02T11:13:05.544Z_
 ### Full Stack Senior Developer with French
 
 - **URL:** [https://www.inetum.com/global/en/careers/0585666a-fa0f-47ff-a47e-ec21cfcf62fa.html](https://www.inetum.com/global/en/careers/0585666a-fa0f-47ff-a47e-ec21cfcf62fa.html)
-- **Work Mode:** remote
 - **Location:** București
 - **Tags:** java, react, angular, spring, cloud, docker, kubernetes, ansible, jenkins, ci/cd, oracle, scrum
 - **Status:** scraped
@@ -146,7 +131,6 @@ _Generated: 2026-12-02T11:13:05.544Z_
 ### Cobol Developer with French
 
 - **URL:** [https://www.inetum.com/global/en/careers/4ebe3b3d-a075-4a1f-bfc0-170cb4baf1e1.html](https://www.inetum.com/global/en/careers/4ebe3b3d-a075-4a1f-bfc0-170cb4baf1e1.html)
-- **Work Mode:** remote
 - **Location:** București
 - **Tags:** cobol, agile
 - **Status:** scraped
@@ -156,7 +140,7 @@ _Generated: 2026-12-02T11:13:05.544Z_
 - **URL:** [https://www.inetum.com/global/en/careers/20780c91-424a-471c-aa71-085413423124.html](https://www.inetum.com/global/en/careers/20780c91-424a-471c-aa71-085413423124.html)
 - **Work Mode:** remote
 - **Location:** București
-- **Tags:** java, angular, spring, cloud, docker, jenkins, git, linux, oracle, nosql, agile, automation, selenium
+- **Tags:** java, angular, spring, cloud, docker, jenkins, git, oracle, nosql, agile, automation, selenium
 - **Status:** scraped
 
 ### Appian Software Developer
