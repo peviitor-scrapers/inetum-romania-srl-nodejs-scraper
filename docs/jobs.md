@@ -10,17 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, CAL. VICTORIEI, NR.145, BIROUL 31, ET.3 |
 | Website | [https://www.inetum.com](https://www.inetum.com) |
 | Careers | [https://www.inetum.com/en/careers](https://www.inetum.com/en/careers) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
-## Current Job Listings (23)
+## Current Job Listings (25)
 
-_Generated: 2026-12-04T06:38:39.775Z_
-
-### Chief Data Office Protection Analyst  with French
-
-- **URL:** [https://www.inetum.com/global/en/careers/6923c9b4-1c98-474c-a1bd-7152a15fe6b5.html](https://www.inetum.com/global/en/careers/6923c9b4-1c98-474c-a1bd-7152a15fe6b5.html)
-- **Location:** București
-- **Status:** scraped
+_Generated: 2026-12-05T15:08:48.366Z_
 
 ### Scrum Master with French
 
@@ -179,4 +173,27 @@ _Generated: 2026-12-04T06:38:39.775Z_
 - **Work Mode:** remote
 - **Location:** București
 - **Tags:** java, javascript, typescript, node, cloud, sap, automation
+- **Status:** scraped
+
+### Business Analyst with French
+
+- **URL:** [https://www.inetum.com/global/en/careers/caba4099-75a0-4be7-a217-46894a9540dd.html](https://www.inetum.com/global/en/careers/caba4099-75a0-4be7-a217-46894a9540dd.html)
+- **Location:** București
+- **Tags:** java, agile, scrum, jira
+- **Status:** scraped
+
+### Automation Tester with French
+
+- **URL:** [https://www.inetum.com/global/en/careers/f6b2f648-cf29-4c74-80da-8825d15f4f3c.html](https://www.inetum.com/global/en/careers/f6b2f648-cf29-4c74-80da-8825d15f4f3c.html)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** ci/cd, devops, agile, scrum, jira, qa, automation, selenium, playwright, performance testing, jmeter, loadrunner
+- **Status:** scraped
+
+### IT Application Analyst & Support with French
+
+- **URL:** [https://www.inetum.com/global/en/careers/aeb08391-cfec-421b-bb7a-29805fe03998.html](https://www.inetum.com/global/en/careers/aeb08391-cfec-421b-bb7a-29805fe03998.html)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** ci/cd, devops, linux, sql, agile, automation
 - **Status:** scraped
