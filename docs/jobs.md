@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, CAL. VICTORIEI, NR.145, BIROUL 31, ET.3 |
 | Website | [https://www.inetum.com](https://www.inetum.com) |
 | Careers | [https://www.inetum.com/en/careers](https://www.inetum.com/en/careers) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (25)
 
-_Generated: 2026-12-05T15:08:48.366Z_
+_Generated: 2026-12-06T15:09:07.286Z_
 
 ### Scrum Master with French
 
